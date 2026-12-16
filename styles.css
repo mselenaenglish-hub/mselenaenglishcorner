@@ -1,0 +1,482 @@
+
+/* =================================
+   THE COLOR PALETTE
+================================= */
+
+:root {
+  --cream: #F5F0E5;
+  --olive: #687653;
+  --dark-olive: #354536;
+  --rust: #A75E40;
+  --ink: #292820;
+  --muted: #777568;
+  --light-green: #E6E8DC;
+  --light-blue: #E3E8E6;
+  --butter: #EAE3C9;
+}
+
+/* =================================
+   GENERAL STYLES
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* =================================
+   NAVIGATION
+================================= */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 7%;
+  border-bottom: 1px solid #ded8c9;
+}
+
+.logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.logo span {
+  color: var(--olive);
+}
+
+nav {
+  display: flex;
+  gap: 28px;
+}
+
+nav a {
+  font-size: 12px;
+  color: var(--muted);
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: var(--rust);
+}
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.hero {
+  text-align: center;
+  padding: 65px 20px 115px;
+  max-width: 1400px;
+  margin: auto;
+}
+
+.eyebrow {
+  color: var(--rust);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(42px, 6vw, 82px);
+  font-weight: 600;
+  line-height: 0.98;
+  margin: -30px 0;
+  white-space: nowrap;
+  width: 100%;
+  text-align: center;
+  position: relative;
+  left: 0vw;
+}
+
+.hero h1 em {
+  color: var(--olive);
+  font-weight: 600;
+}
+
+.intro {
+  color: var(--muted);
+  max-width: 470px;
+  margin: 30px auto 25px;
+  line-height: 1.9;
+  font-size: 14px;
+}
+
+.main-button {
+  display: inline-block;
+  background: var(--dark-olive);
+  color: white;
+  padding: 20px 26px;
+  font-size: 14px;
+  transition: background 0.25s;
+  margin-top: 45px;
+}
+
+.main-button:hover {
+  background: var(--rust);
+}
+
+.hero-note {
+  margin-top: 55px;
+  color: var(--rust);
+  font-size: 9px;
+  letter-spacing: 4px;
+}
+
+/* =================================
+   RESOURCE COLLECTION
+================================= */
+
+.resources {
+  padding: 55px 7%;
+  background: #FAF7EF;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-heading h2,
+.levels h2 {
+  color: var(--rust);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 48px;
+  font-weight: 500;
+  margin: 12px 0;
+}
+
+.section-heading > p:last-child {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.resource-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.resource-card {
+  position: relative;
+  overflow: hidden;
+  padding: 32px;
+  min-height: 245px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: transform 0.25s;
+}
+
+.resource-card:hover {
+  transform: translateY(-5px);
+}
+
+.resource-card::after {
+  content: "✧";
+  position: absolute;
+  right: 25px;
+  top: 20px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+  color: var(--rust);
+  opacity: 0.55;
+}
+
+.grammar {
+  background: var(--light-green);
+}
+
+.reading {
+  background: #EFE3D8;
+}
+
+.quizzes {
+  background: var(--light-blue);
+}
+
+.journal {
+  background: var(--butter);
+}
+
+.number {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: var(--muted);
+}
+
+.illustration {
+  font-size: 28px;
+  color: var(--rust);
+  margin: 10px 0 5px;
+}
+
+.resource-card h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 34px;
+  font-weight: 600;
+  width: 100%;
+  text-align: center;
+  overflow-wrap: break-word;
+  min-height: 2.4em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.resource-card p {
+  font-size: 12px;
+  color: var(--ink);
+  margin-top: 2px;
+  line-height: 1.7;
+}
+
+.card-link {
+  font-size: 25px;
+  color: var(--ink);
+  margin-top: auto;
+  padding-top: 15px;
+}
+
+/* =================================
+   SPACE DOODLE DIVIDER
+================================= */
+
+.doodle-divider {
+  width: 100%;
+  max-width: 700px;
+  margin: 50px auto -25px;
+  padding: 0 -40px;
+  text-align: center;
+}
+
+.doodle-divider img {
+  display: block;
+  width: 100%;
+  max-height: 180px;
+  object-fit: contain;
+  opacity: 1;
+  filter: none;
+  mix-blend-mode: normal;
+}
+
+/* MOVE ATLAS DOWN */
+
+.doodle-divider img[src="images/atlas.png"] {
+  position: relative;
+  top: 15px;
+}
+
+/* =================================
+   LEVELS
+================================= */
+
+.levels {
+  padding: 45px 10% 85px;
+  text-align: center;
+}
+
+.levels h2 {
+  margin: 8px 0 12px;
+}
+
+.level-list {
+  max-width: 650px;
+  margin: 25px auto 0;
+}
+
+.level-list a {
+  display: flex;
+  justify-content: space-between;
+  padding: 17px 10px;
+  border-bottom: 1px solid #d9d2c3;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 27px;
+  transition: color 0.2s;
+}
+
+.level-list a span {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  color: var(--ink);
+  align-self: center;
+}
+
+.level-list a:hover {
+  color: var(--rust);
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+  border-top: 1px solid #ded8c9;
+  padding: 30px 7%;
+  display: flex;
+  justify-content: space-between;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+footer p {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+footer span {
+  color: var(--olive);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+}
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 650px) {
+
+  .navbar {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  nav {
+    gap: 14px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav a {
+    font-size: 10px;
+  }
+
+  .hero {
+    padding: 45px 20px;
+  }
+
+  .hero h1 {
+    white-space: normal;
+    left: 0;
+    width: 100%;
+    margin: -30px 0;
+    text-align: center;
+  }
+
+  .resource-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading h2,
+  .levels h2 {
+    font-size: 38px;
+  }
+
+  .levels {
+    padding: 30px 8% 65px;
+  }
+
+  .doodle-divider {
+    margin-bottom: 0;
+  }
+
+  footer {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+/* =================================
+   WORD CLOUD
+================================= */
+
+.word-cloud {
+  position: relative;
+  width: 100%;
+  min-height: 260px;
+  margin: 10px auto -50px;
+  overflow: hidden;
+}
+
+.word {
+  position: absolute;
+  font-family: Georgia, serif;
+  color: var(--olive);
+  white-space: nowrap;
+}
+
+.w1 { top: 8%; left: 8%; font-size: 30px; }
+.w2 { top: 18%; left: 36%; font-size: 38px; color: var(--rust); }
+.w3 { top: 55%; left: 15%; font-size: 20px; }
+.w4 { top: 72%; left: 45%; font-size: 32px; color: var(--rust); }
+.w5 { top: 10%; left: 75%; font-size: 25px; }
+.w6 { top: 65%; left: 80%; font-size: 28px; color: var(--rust); }
+.w7 { top: 38%; left: 30%; font-size: 24px; }
+.w8 { top: 48%; left: 55%; font-size: 30px; font-style: italic; }
+.w9 { top: 82%; left: 5%; font-size: 22px; color: var(--rust); }
+.w10 { top: 30%; left: 70%; font-size: 19px; }
+.w11 { top: 85%; left: 65%; font-size: 25px; }
+.w12 { top: 5%; left: 53%; font-size: 19px; }
+.w13 { top: 55%; left: 42%; font-size: 22px; }
+.w14 { top: 35%; left: 3%; font-size: 27px; font-style: italic; }
+.w15 { top: 65%; left: 28%; font-size: 20px; }
+.w16 { top: 42%; left: 88%; font-size: 23px; }
+
+/* =================================
+   GRAMMAR PAGE ADJUSTMENTS
+================================= */
+
+.grammar-hero {
+  padding-bottom: 40px;
+}
+
+.grammar-hero .intro {
+  max-width: 650px;
+  margin: 25px auto 0;
+  text-align: center;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.grammar-heading .eyebrow {
+  font-size: 20px;
+}
+/* FIX GRAMMAR PAGE DESCRIPTION */
+.grammar-hero .intro {
+  font-family: 'Gormorant Garamond', serif;
+  font-size: 20px;
+  line-height: 1.8;
+  font-weight: 400;
+  max-width: 750px;
+  width: 90%;
+  margin: 25px auto 0;
+  text-align: center;
+  color:#354536
+}
+.grammar-hero {
+  padding-bottom: 30px;
+}
+.grammar-hero + .resources {
+  padding-top: 55px;
+}
