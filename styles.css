@@ -105,8 +105,7 @@ nav a:hover {
   width: 100%;
   text-align: center;
   position: relative;
-  left: -2vw;
-  transform: translateX(-15px);
+  left: 0vw;
 }
 
 .hero h1 em {
